@@ -1,6 +1,6 @@
 {
  "games": 1706,
- "hours": 15721,
+ "hours": 15741,
  "level": 53,
  "badges": 52,
  "xp": 17362,
@@ -8,16 +8,16 @@
   {
    "appid": 39210,
    "name": "FINAL FANTASY XIV Online",
-   "hours": 1382,
+   "hours": 1403,
    "img": "/steam/img/39210.jpg",
-   "hours2w": 243
+   "hours2w": 234
   }
  ],
  "mostPlayed": [
   {
    "appid": 39210,
    "name": "FINAL FANTASY XIV Online",
-   "hours": 1382,
+   "hours": 1403,
    "img": "/steam/img/39210.jpg"
   },
   {
@@ -50,7 +50,7 @@
   },
   {
    "appid": 39210,
-   "hours": 1382
+   "hours": 1403
   },
   {
    "appid": 306130,
@@ -146,5 +146,5 @@
   "checked": 1706,
   "total": 1706
  },
- "updated": "2026-12-04T05:16:39.900Z"
+ "updated": "2026-12-05T13:24:38.639Z"
 }
